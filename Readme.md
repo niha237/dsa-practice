@@ -1,4 +1,3 @@
 # DSA Practice
 
-Grind 75 solutions in Python, organised by pattern. Every solution includes notes on the approach and its complexity.
-
+Grind 75 solutions in Python, organised by pattern. Each file starts with the pattern, the key trick and the time/space complexity.
