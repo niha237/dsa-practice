@@ -18,7 +18,7 @@ class Solution(object):
                     if not stack or stack.pop() != dict[ch]:
                         return False
 
-        return True
+        return not stack
 
                 
 
