@@ -1,3 +1,5 @@
+#time complexity o(n) for n number of nodes in a tree as it recursively call hte tree nodes while swapping nodes takes constant time operation .
+#space complexity 0(nlogn) as it is binary tree
 # Definition for a binary tree node.
 # class TreeNode(object):
 #     def __init__(self, val=0, left=None, right=None):

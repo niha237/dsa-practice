@@ -1,3 +1,5 @@
+#we use two pointers one at start and one from end we skip the nonaplha
+#time complexity is 0(n) as each character is checked once for n number of charecters in a string
 class Solution(object):
     def isPalindrome(self, s):
         left = 0
